@@ -9,7 +9,7 @@
 到本仓库的 **[Releases](../../releases/latest)** 页面下载压缩包：
 
 ```text
-一颗小冻-互动壁纸-分享包.zip
+HZMDong-Interactive-Wallpaper-Share.zip
 ```
 
 压缩包里有两套用法、三份中文说明书和预览图，按自己的情况选一套即可：
@@ -22,6 +22,8 @@
 ```
 
 > 打开压缩包不会自动安装任何东西。原生版是本地生成的未签名 exe，首次运行如果出现 SmartScreen 提示，需要点“更多信息 → 仍要运行”。
+
+> GitHub Release 的附件名只能使用英文，所以附件名是 `HZMDong-Interactive-Wallpaper-Share.zip`；它对应说明书里提到的“一颗小冻-互动壁纸-分享包.zip”，内容完全相同。另两个单独包分别是 `HZMDong-Native-Windows-x64.zip` 和 `HZMDong-Lively-Wallpaper.zip`。
 
 ## 两个版本
 
@@ -40,7 +42,7 @@
 
 ## 原生互动版：快速开始
 
-1. 把 `一颗小冻-互动壁纸-分享包.zip` 完整解压到固定文件夹（不要在压缩包里直接运行）。
+1. 把下载的 `HZMDong-Interactive-Wallpaper-Share.zip` 完整解压到固定文件夹（不要在压缩包里直接运行）。
 2. 打开 `01-原生互动版`，双击 `HZMDongWallpaper.exe`。启动后桌面图标和壁纸同时显示，鼠标移到房间上可直接点击、拖动。
 3. 第一次起名：按 `Ctrl+Alt+D` 进入完整互动模式 → 点冰箱 → 点玻璃杯 → 点托盘倒水 → 等约 1 分钟 → 再点托盘 → 输入一个字、选性别、点对勾 → 点右上角“回到互动壁纸”或再按 `Ctrl+Alt+D`。
 4. 按 `Ctrl+Alt+I` 只隐藏 / 显示桌面图标；壁纸和鼠标互动不受影响。再按一次恢复。
