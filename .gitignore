@@ -1,0 +1,10 @@
+output/
+hzm-wallpaper/dist/
+hzm-wallpaper/data/
+hzm-wallpaper/startup.log
+hzm-wallpaper/debug.port
+hzm-wallpaper/debug.stay
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
